@@ -9,7 +9,7 @@
   <body class="bg-light">
       <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm sticky-top">
-    <div class="container">
+    <div class="container-fluid">
       <a class="navbar-brand d-flex align-items-center" href="index.html">
         <img src="./img/logo.png" alt="Logo" width="45" height="50" class="me-2" />
         <span class="fw-bold">SMKN 4 Tasikmalaya</span>
@@ -21,30 +21,9 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <?php
-              $menu = [
-                ["title" => "Beranda", "link" => "index.php"],
-                ["title" => "Profil Sekolah", "link" => "profil.php"],
-                ["title" => "Ekstrakurikuler", "link" => "eskul.php"],
-                ["title" => "Galeri", "link" => "galeri.php"],
-              ];
-              $current_page = basename($_SERVER['PHP_SELF']);
+           <?php
+          include 'menu.php'; 
           ?>
-          
-          <ul class="navbar-nav">
-            <?php foreach ($menu as $item): ?>
-              <div class="nav-item">
-                <?php if ($current_page == $item['link']): ?>
-                  <a class="nav-link active" aria-current="page" href="<?= $item['link']; ?>">
-                    <?= $item['title']; ?>
-                </a>
-            <?php else: ?>
-                <a class="nav-link" href="<?= $item['link']; ?>">
-                    <?= $item['title']; ?>
-                </a>
-            <?php endif; ?>
-            </div>
-    <?php endforeach; ?>
 </ul>
       </div>
     </div>
@@ -58,232 +37,38 @@
       >
         Galeri
       </h2>
-      <div class="row g-4">
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="./img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 1"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="./img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 2"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="./img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 3"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="./img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 4"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 5"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 6"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 7"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-        <div class="col-sm-6 col-md-4 col-lg-3">
-          <img
-            src="img/smkn4.png"
-            class="img-fluid rounded shadow-sm"
-            alt="Galeri 8"
-          />
-        </div>
-      </div>
+
+      <?php
+// Array berisi nama file gambar
+$gambar = [
+  'smkn4.png',
+  'smkn4.png',
+  'smkn4.png',
+  'smkn4.png',
+  'smkntaunsod.png',
+  'smkntaunsod.png',
+  'smkntaunsod.png',
+  'smkntaunsod.png',
+  'smkn4.png',
+  'smkn4.png',
+  'smkntaunsod.png',
+  'smkntaunsod.png',
+];
+?>
+
+<div class="row">
+  <?php foreach ($gambar as $index => $img): ?>
+    <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+      <img 
+        src="img/<?php echo $img; ?>" 
+        class="img-fluid rounded shadow-sm" 
+        alt="Galeri <?php echo $index + 1; ?>" 
+        loading="lazy"
+      />
     </div>
+  <?php endforeach; ?>
+</div>
+    </div>
+    <?php include 'footer.php'; ?>
   </body>
 </html>

@@ -4,19 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./vendor/bs/bs.min.css" />
-    <title>Document</title>
+    <title>Misi</title>
   </head>
   <body>
     <div class="alert alert-dark" role="alert">
-      <div class="row align-items-center mt-4">
+      <div class="row align-items-center mt-2">
         <div class="col-md-4 text-start">
-          <a href="profil.html" class="btn btn-outline-success">kembali</a>
+          <a href="profil.php" class="btn btn-outline-success">kembali</a>
         </div>
-        <div class="col-md-8">
-          <h2
-            class="fw-bold text-success d-inline-block"
-            style="border-bottom: 2px solid #198754"
-          >
+        <div class="col-md-8 ">
+          <h2 class="fw-bold text-success d-inline-block text-center" style="border-bottom: 2px solid #198754">
             MISI SMKN 4 TASIKMALAYA
           </h2>
         </div>
